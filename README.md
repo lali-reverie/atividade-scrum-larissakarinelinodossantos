@@ -1,7 +1,7 @@
 # Projeto: Lista de Compras
 
 ## Sobre o Projeto
-O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas compras em supermecados. Com a utilização dele é possível adicionar os nomes dos produtos, qual seção do supermecado cada item se encontra e a quantidade de compra de cada item, tudo de forma manual e com um botão de "Finalizou a compra" para evitar que um imprevisto limpe a lista de compras sem intenção, com o foco em ser um sistema simples e de fácil entendimento. 
+O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas compras em supermecados. Com a utilização dele é possível adicionar os nomes dos produtos, qual seção do supermecado cada item se encontra e a quantidade de compra de cada item, tudo de forma clara e com um botão de "Finalizou a compra" para evitar que um imprevisto limpe a lista de compras sem intenção, com o foco em ser um sistema simples e de fácil entendimento. 
 
 ## Time Scrum
 * **Product Owner:** Responsavél por definir as regras do aplicativo e o que vai ser essêncial para o usuário.
@@ -27,7 +27,7 @@ O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas co
 4. Marcar produto como "no carrinho".
 5. Remover o produto da lista.
 6. Marcar "Finalizou compra" para limpar a lista toda.
-7. Visualizar a quantidade total de produtos adicioanados.
+7. Visualizar a quantidade total de produtos adicionados.
 8. Editar o nome de um produto já adicionado na lista.
 9. Manter os produtos gravados no sistema até a finalização da compra.
 
@@ -37,3 +37,14 @@ O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas co
 3. Escolher qual é a seção do produto no supermecado.
 4. Manter os produtos gravados no sistema até a finalização da compra
 5. Marcar "Finalizou compra" para limpar a lista toda.
+
+## Sprint Planning
+* **Duração da Sprint:** 2 semanas.
+  
+* **Sprint Backlog:**
+1. Adicionar o nome do produto.
+2. Adicionar a quantidade do produto.
+3. Escolher qual é a seção do produto no supermecado.
+
+## Burndown
+O gráfico burdown é ferramenta simples e visual que mostra quanto trabalho ainda falta para terminar o projeto dentro do prazo. Ele serve para acompanhar o progresso da Sprint, como um visualizador em tempo real do trabalho a ser feito e o tempo ainda disponível para a conclusão dela.
