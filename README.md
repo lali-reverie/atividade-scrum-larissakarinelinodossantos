@@ -19,3 +19,21 @@ O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas co
 * **Product Backlog:** É uma lista organizada de tudo que precisa ser feito no projeto.
 * **Sprint Backlog:** É uma lista de prioridade de tarefas de cada Sprint, selecionadas do Product Backlog.
 * **Incremento:** É a soma de todos os itens do Backlog completados durante a Sprint.
+
+## Product Backlog
+1. Adicionar o nome do produto.
+2. Adicionar a quantidade do produto.
+3. Escolher qual é a seção do produto no supermecado.
+4. Marcar produto como "no carrinho".
+5. Remover o produto da lista.
+6. Marcar "Finalizou compra" para limpar a lista toda.
+7. Visualizar a quantidade total de produtos adicioanados.
+8. Editar o nome de um produto já adicionado na lista.
+9. Manter os produtos gravados no sistema até a finalização da compra.
+
+## Priorização
+1. Adicionar o nome do produto.
+2. Adicionar a quantidade do produto.
+3. Escolher qual é a seção do produto no supermecado.
+4. Manter os produtos gravados no sistema até a finalização da compra
+5. Marcar "Finalizou compra" para limpar a lista toda.
