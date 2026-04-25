@@ -1,7 +1,7 @@
 # Projeto: Lista de Compras
 
 ## Sobre o Projeto
-O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas compras em supermecados. Com a utilização dele é possível adicionar os nomes dos produtos, qual seção do supermecado cada item se encontra e a quantidade de compra de cada item, tudo de forma clara e com um botão de "Finalizou a compra" para evitar que um imprevisto limpe a lista de compras sem intenção, com o foco em ser um sistema simples e de fácil entendimento. 
+O projeto consiste em uma ferramenta simples, que busca ajudar o usuário nas compras em supermercados. Com a utilização dele é possível adicionar os nomes dos produtos, qual seção do supermercado cada item se encontra e a quantidade de compra de cada item, tudo de forma clara com um sistema que grava as últimas mudanças para evitar que um imprevisto limpe a lista de compras sem intenção, com o foco em ser um sistema simples e de fácil entendimento. 
 
 ## Time Scrum
 * **Product Owner:** Responsavél por definir as regras do aplicativo e o que vai ser essêncial para o usuário.
